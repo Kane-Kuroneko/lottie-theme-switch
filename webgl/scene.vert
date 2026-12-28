@@ -1,0 +1,6 @@
+#version 300 es
+precision highp float;
+void main() {
+   vec2 corner = vec2(gl_VertexID == 1 ? 3. : -1.,gl_VertexID == 2 ? 3. : -1.);
+   gl_Position = vec4(corner,0.,1.);
+}

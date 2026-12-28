@@ -1,0 +1,170 @@
+body {
+   margin: 0;
+   background: #e2e2e2;
+}
+
+main {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: 100%;
+   height: 100vh;
+   height: 100dvh;
+   overflow: clip;
+}
+
+.scene,
+canvas {
+   width: 100%;
+   height: 100%;
+}
+
+.scene {
+   display: grid;
+   place-items: center;
+   position: relative;
+}
+
+canvas {
+   position: absolute;
+   inset: 0;
+}
+
+.art {
+   position: absolute;
+   line-height: 0;
+   width: min(136vw, 133vh, 1060px);
+   width: min(136vw, 133dvh, 1060px);
+   aspect-ratio: 990 / 742;
+}
+
+.art:empty {
+   display: none;
+}
+
+/* Extend the artwork's sky into the margins on wide and tall screens. */
+.art > svg {
+   display: block;
+   overflow: visible;
+}
+
+.art > svg > g[clip-path] {
+   clip-path: none;
+}
+
+.toggle {
+   position: absolute;
+   width: calc(608 * var(--unit));
+   height: calc(288 * var(--unit));
+   transform: translate(calc(10 * var(--unit)), calc(-4.5 * var(--unit)));
+   padding: 0;
+   border: 0;
+   border-radius: 999px;
+   background: transparent;
+   cursor: pointer;
+   touch-action: manipulation;
+   -webkit-tap-highlight-color: transparent;
+}
+
+canvas[hidden] ~ .toggle {
+   width: min(86.5vw, 84.6dvh, 674px);
+   height: auto;
+   aspect-ratio: 630 / 297;
+   transform: none;
+}
+
+:focus-visible {
+   outline: 3px solid #6495ed;
+   outline-offset: 8px;
+}
+
+body {
+   font-family: system-ui, sans-serif;
+}
+.controls {
+   position: absolute;
+   bottom: max(5dvh, env(safe-area-inset-bottom));
+   display: flex;
+   align-items: center;
+   padding: 4px;
+   gap: 2px;
+   color: #383839;
+   background: rgba(255, 255, 255, 0.52);
+   border: 1px solid rgba(255, 255, 255, 0.26);
+   border-radius: 999px;
+   box-shadow: 0 3px 18px #0000000a;
+   backdrop-filter: blur(14px);
+   transition:
+      color 0.4s,
+      background 0.4s;
+}
+.scene[data-night='true'] .controls {
+   background: #25262bbf;
+   color: #f6f6f8;
+   border-color: #ffffff14;
+}
+.controls button {
+   display: grid;
+   place-items: center;
+   cursor: pointer;
+   font:
+      550 14px system-ui,
+      sans-serif;
+   letter-spacing: -0.02em;
+   background: transparent;
+   border: 0;
+   border-radius: 999px;
+   padding: 0;
+   width: 42px;
+   height: 42px;
+   color: inherit;
+}
+.controls button[aria-pressed] {
+   width: 84px;
+}
+.controls button:disabled {
+   opacity: 0.45;
+   cursor: default;
+}
+.controls button:enabled:hover {
+   background: #88888826;
+}
+.controls button[aria-pressed='true'] {
+   background: #27272a;
+   color: white;
+}
+.scene[data-night='true'] button[aria-pressed='true'] {
+   background: #f6f6f8;
+   color: #19191b;
+}
+.controls svg {
+   width: 19px;
+   height: 19px;
+   fill: none;
+   stroke: currentColor;
+   stroke-width: 1.8;
+   stroke-linecap: round;
+   stroke-linejoin: round;
+}
+.controls .audio {
+   margin-left: 6px;
+}
+@media (max-height: 425px) {
+   .controls {
+      bottom: 5px;
+      padding: 2px;
+   }
+   .controls button {
+      height: 32px;
+   }
+}
+@media (max-height: 215px) {
+   .controls {
+      display: none;
+   }
+}
+@media (prefers-reduced-motion: reduce) {
+   .controls {
+      transition: none;
+   }
+}

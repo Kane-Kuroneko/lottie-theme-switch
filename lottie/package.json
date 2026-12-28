@@ -1,0 +1,13 @@
+{
+   "name": "lottie-theme-switch-asset",
+   "version": "1.0.0",
+   "type": "module",
+   "license": "WTFPL",
+   "engines": { "node": ">=22.18.0" },
+   "scripts": {
+      "build": "node src/build.ts",
+      "test": "node --test test.ts"
+   },
+   "exports": "./dist/eclipse.json",
+   "files": ["dist/eclipse.json"]
+}

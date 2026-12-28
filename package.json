@@ -1,0 +1,32 @@
+{
+   "name": "lottie-theme-switch",
+   "private": true,
+   "version": "1.0.0",
+   "type": "module",
+   "scripts": {
+      "dev": "vite",
+      "asset": "node lottie/src/build.ts",
+      "check": "tsc --noEmit",
+      "test": "node --test lottie/test.ts",
+      "build": "npm run check && vite build",
+      "preview": "vite preview"
+   },
+   "dependencies": {
+      "lottie-web": "5.13.0",
+      "react": "^19.2.0",
+      "react-dom": "^19.2.0"
+   },
+   "devDependencies": {
+      "@types/react": "^19.2.0",
+      "@types/react-dom": "^19.2.0",
+      "typescript": "~5.9.3",
+      "vite": "^7.3.0",
+      "vite-plugin-singlefile": "^2.3.0",
+      "@types/node": "^22.18.0",
+      "prettier": "^3.6.2"
+   },
+   "license": "WTFPL",
+   "engines": {
+      "node": ">=22.18.0"
+   }
+}
