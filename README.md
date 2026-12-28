@@ -42,7 +42,7 @@ npm ci
 npm run dev
 ```
 
-Open the URL printed by Vite. Click the switch or focus it and press **Space** or **Enter**. Use the bottom controls to compare renderers, mute the sound, or save the JSON. The switch respects your device’s reduced motion setting.
+Open the URL printed by Vite. Click the switch or focus it and press **Space** or **Enter** to play the full transition. Use the bottom controls to compare renderers, mute the sound, or save the JSON. The device’s reduced motion setting suppresses the toolbar fade only.
 
 | Directory | What lives here |
 | --- | --- |

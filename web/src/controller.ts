@@ -38,12 +38,7 @@ export function createController(
       current = target
       playing = true
       const { start, stop } = segments[current]
-      if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
-         time = stop
-         player.render(time)
-         playing = false
-         return
-      }
+      // The switch is an explicit playback request, even with reduced UI motion.
       const elapsed = await sound.begin(current)
       if (disposed) return
       let lastFrame = performance.now()
