@@ -49,8 +49,11 @@ Open the URL printed by Vite. Click the switch or focus it and press **Space** o
 | [lottie/](lottie/) | Independent TypeScript artwork generator, tests and published JSON |
 | [web/](web/) | React demo, keyboard controls, playback clock and synthesized sound effects |
 | [webgl/](webgl/) | Optional WebGL 2 scene with procedural lunar relief, corona and particle lighting |
+| [reference/audio/](reference/audio/) | Original sound effects and cue times for animation development |
 
-The demo opens in Lottie mode. WebGL adds shading and depth in a separate renderer. The JSON works independently of both React and WebGL. Sound is supplied by the demo.
+The demo opens in Lottie mode. Its star field uses vector ellipses and radial gradients. The optional WebGL renderer computes starlight in a fragment shader. The JSON works independently of both React and WebGL.
+
+The hosted demo synthesizes its sound effects. To use the [reference recording](reference/audio/) locally, copy it to `web/local/eclipse.m4a` before starting Vite or building the offline page.
 
 ## Develop and publish
 

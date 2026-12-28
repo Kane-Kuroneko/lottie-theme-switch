@@ -15,7 +15,9 @@
 | 夜晚 | `night` | `player.playSegments([0, 268], true)` |
 | 白天 | `day` | `player.playSegments([268, 420], true)` |
 
-网页默认渲染该 JSON。可选的 WebGL 2 场景会实时计算月球地形、日冕和粒子光照。网页单独生成同步音效。
+网页默认渲染该 JSON。Lottie 星空用矢量椭圆和径向渐变绘制。可选的 WebGL 2 场景会实时计算星光、月球地形、日冕和粒子光照。
+
+在线演示使用合成音效。[原片音轨与时间点](../reference/audio/) 用于动画调校。要在本地使用原声，请在启动 Vite 或构建离线页面前，将音轨复制到 `web/local/eclipse.m4a`。
 
 ## 本地开发
 
