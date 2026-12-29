@@ -11,12 +11,4 @@ Times are in seconds from the start of the recording. The [demo timeline](../../
 | Day → night | 0.15 | 5.30 | 5.90 |
 | Night → day | 5.90 | 8.55 | 9.12 |
 
-To preview the recording locally, run these commands from the repository root after installing dependencies.
-
-```sh
-mkdir -p web/local
-cp reference/audio/eclipse.m4a web/local/eclipse.m4a
-npm run dev
-```
-
-The local override also applies to `npm run build`. GitHub Pages uses synthesized effects. The standalone Lottie JSON is silent.
+Vite embeds this recording in both the GitHub Pages demo and the offline HTML. The [audio player](../../web/src/sound.ts) decodes it once per renderer and uses the audio output clock to drive the animation. Browsers that cannot decode AAC use synthesized effects. The standalone Lottie JSON is silent.

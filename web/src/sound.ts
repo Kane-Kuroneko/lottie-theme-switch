@@ -1,14 +1,16 @@
+import recording from '../../reference/audio/eclipse.m4a?inline'
 import { synthesize } from './synthesize'
 import { segments, type Segment } from './timeline'
 
-// An optional local recording has the same timeline as the synthesized cues.
-const [recording] = Object.values(
-   import.meta.glob<string>('../local/eclipse.m4a', {
-      query: '?inline',
-      eager: true,
-      import: 'default'
-   })
-)
+async function loadEffects(audio: AudioContext) {
+   const data = await fetch(recording).then((response) => response.arrayBuffer())
+   try {
+      return await audio.decodeAudioData(data)
+   } catch (error) {
+      console.warn('AAC decoding failed, using synthesized effects', error)
+      return synthesize(audio)
+   }
+}
 
 function elapsedClock() {
    const start = performance.now()
@@ -27,11 +29,7 @@ export function createSound() {
          // Create and unlock the audio context in the switch's activation event.
          const audio = (context ??= new AudioContext({ latencyHint: 'interactive' }))
          const ready = audio.resume()
-         decoded ??= recording
-            ? fetch(recording)
-                 .then((response) => response.arrayBuffer())
-                 .then((data) => audio.decodeAudioData(data))
-            : Promise.resolve(synthesize(audio))
+         decoded ??= loadEffects(audio)
          const [buffer] = await Promise.all([decoded, ready])
          if (muted || audio.state !== 'running') return elapsedClock()
          const { start, tail } = segments[name]
