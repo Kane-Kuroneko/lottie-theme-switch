@@ -2,9 +2,9 @@
 
 [在线体验](https://kane-kuroneko.github.io/lottie-theme-switch/) · [下载独立 JSON](https://raw.githubusercontent.com/Kane-Kuroneko/lottie-theme-switch/main/lottie/dist/eclipse.json) · [Lottie 版](https://kane-kuroneko.github.io/lottie-theme-switch/?renderer=lottie) · [English](../README.md)
 
-[![月球滚过太阳，火花散开，夜幕降临，再次点击回到白天](eclipse.webp)](https://kane-kuroneko.github.io/lottie-theme-switch/)
+[![WebGL 预览，月球滚过太阳，火花散开，夜幕降临，再次点击回到白天](eclipse-webgl.webp)](https://kane-kuroneko.github.io/lottie-theme-switch/)
 
-点击开关，或聚焦后按空格、回车，播放完整的昼夜切换动画。底部可切换 Lottie 和 WebGL、静音及下载素材。系统启用“减少动态效果”时，仅关闭工具栏的渐变过渡。
+上图由 WebGL 渲染。点击动图进入演示页，点击开关或聚焦后按空格、回车，播放完整的昼夜切换动画。底部可切换 Lottie 和 WebGL、静音及下载素材。系统启用“减少动态效果”时，仅关闭工具栏的渐变过渡。
 
 ## 在自己的项目中使用
 

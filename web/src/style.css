@@ -81,13 +81,11 @@ canvas[hidden] ~ .toggle {
 body {
    font-family: system-ui, sans-serif;
 }
+.repository,
 .controls {
    position: absolute;
-   bottom: max(5dvh, env(safe-area-inset-bottom));
    display: flex;
    align-items: center;
-   padding: 4px;
-   gap: 2px;
    color: #383839;
    background: rgba(255, 255, 255, 0.52);
    border: 1px solid rgba(255, 255, 255, 0.26);
@@ -98,7 +96,25 @@ body {
       color 0.4s,
       background 0.4s;
 }
-.scene[data-night='true'] .controls {
+.repository {
+   top: calc(clamp(12px, 3vh, 28px) + env(safe-area-inset-top));
+   right: calc(clamp(12px, 3vw, 28px) + env(safe-area-inset-right));
+   padding: 0 16px;
+   min-height: 44px;
+   gap: 8px;
+   text-decoration: none;
+   font-size: 14px;
+   font-weight: 600;
+}
+.repository:hover {
+   box-shadow: 0 3px 18px #00000017, 0 0 0 1px #88888855;
+}
+.controls {
+   bottom: max(5dvh, env(safe-area-inset-bottom));
+   padding: 4px;
+   gap: 2px;
+}
+.scene[data-night='true'] :is(.repository, .controls) {
    background: #25262bbf;
    color: #f6f6f8;
    border-color: #ffffff14;
@@ -164,6 +180,7 @@ body {
    }
 }
 @media (prefers-reduced-motion: reduce) {
+   .repository,
    .controls {
       transition: none;
    }

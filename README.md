@@ -4,9 +4,9 @@ Roll the moon across the sun to turn day into night. Tap again to bring the ligh
 
 **[Try the switch](https://kane-kuroneko.github.io/lottie-theme-switch/)** · [Download eclipse.json](https://raw.githubusercontent.com/Kane-Kuroneko/lottie-theme-switch/main/lottie/dist/eclipse.json) · [Lottie demo](https://kane-kuroneko.github.io/lottie-theme-switch/?renderer=lottie) · [中文](docs/README.zh-CN.md)
 
-[![Animated preview of a moon crossing the sun, scattering sparks and returning to daylight](docs/eclipse.webp)](https://kane-kuroneko.github.io/lottie-theme-switch/)
+[![WebGL preview of the moon crossing the sun, scattering sparks and returning to daylight](docs/eclipse-webgl.webp)](https://kane-kuroneko.github.io/lottie-theme-switch/)
 
-The preview is rendered from the [standalone Lottie file](lottie/dist/eclipse.json). Its 990 × 742 composition runs at 60 fps. All the craters, light, particles and stars are vector shapes. You can upload the JSON to LottieFiles or use it directly in an app.
+The preview shows the WebGL renderer. For a portable vector version, try the [Lottie demo](https://kane-kuroneko.github.io/lottie-theme-switch/?renderer=lottie). The [standalone JSON](lottie/dist/eclipse.json) runs at 60 fps on a 990 × 742 artboard and works directly in LottieFiles or your app.
 
 ## Play a transition
 
