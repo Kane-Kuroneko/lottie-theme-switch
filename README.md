@@ -2,7 +2,7 @@
 
 Roll the moon across the sun to turn day into night. Tap again to bring the light back.
 
-**[Try the switch](https://kane-kuroneko.github.io/lottie-theme-switch/)** · [Download eclipse.json](https://raw.githubusercontent.com/Kane-Kuroneko/lottie-theme-switch/main/lottie/dist/eclipse.json) · [WebGL demo](https://kane-kuroneko.github.io/lottie-theme-switch/?renderer=webgl) · [中文](docs/README.zh-CN.md)
+**[Try the switch](https://kane-kuroneko.github.io/lottie-theme-switch/)** · [Download eclipse.json](https://raw.githubusercontent.com/Kane-Kuroneko/lottie-theme-switch/main/lottie/dist/eclipse.json) · [Lottie demo](https://kane-kuroneko.github.io/lottie-theme-switch/?renderer=lottie) · [中文](docs/README.zh-CN.md)
 
 [![Animated preview of a moon crossing the sun, scattering sparks and returning to daylight](docs/eclipse.webp)](https://kane-kuroneko.github.io/lottie-theme-switch/)
 
@@ -51,7 +51,7 @@ Open the URL printed by Vite. Click the switch or focus it and press **Space** o
 | [webgl/](webgl/) | Optional WebGL 2 scene with procedural lunar relief, corona and particle lighting |
 | [reference/audio/](reference/audio/) | Original sound effects and cue times for animation development |
 
-The demo opens in Lottie mode. Its star field uses vector ellipses and radial gradients. The optional WebGL renderer computes starlight in a fragment shader. The JSON works independently of both React and WebGL.
+The demo opens in WebGL mode and falls back to Lottie if WebGL 2 is unavailable. WebGL computes starlight in a fragment shader. Lottie uses vector ellipses and radial gradients. The JSON works independently of both React and WebGL.
 
 The hosted demo synthesizes its sound effects. To use the [reference recording](reference/audio/) locally, copy it to `web/local/eclipse.m4a` before starting Vite or building the offline page.
 

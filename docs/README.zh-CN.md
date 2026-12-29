@@ -1,6 +1,6 @@
 # Lottie 昼夜开关
 
-[在线体验](https://kane-kuroneko.github.io/lottie-theme-switch/) · [下载独立 JSON](https://raw.githubusercontent.com/Kane-Kuroneko/lottie-theme-switch/main/lottie/dist/eclipse.json) · [WebGL 版](https://kane-kuroneko.github.io/lottie-theme-switch/?renderer=webgl) · [English](../README.md)
+[在线体验](https://kane-kuroneko.github.io/lottie-theme-switch/) · [下载独立 JSON](https://raw.githubusercontent.com/Kane-Kuroneko/lottie-theme-switch/main/lottie/dist/eclipse.json) · [Lottie 版](https://kane-kuroneko.github.io/lottie-theme-switch/?renderer=lottie) · [English](../README.md)
 
 [![月球滚过太阳，火花散开，夜幕降临，再次点击回到白天](eclipse.webp)](https://kane-kuroneko.github.io/lottie-theme-switch/)
 
@@ -15,7 +15,7 @@
 | 夜晚 | `night` | `player.playSegments([0, 268], true)` |
 | 白天 | `day` | `player.playSegments([268, 420], true)` |
 
-网页默认渲染该 JSON。Lottie 星空用矢量椭圆和径向渐变绘制。可选的 WebGL 2 场景会实时计算星光、月球地形、日冕和粒子光照。
+网页默认使用 WebGL 2 实时计算星光、月球地形、日冕和粒子光照。WebGL 2 不可用时自动切换到 Lottie，使用矢量椭圆和径向渐变绘制星空。
 
 在线演示使用合成音效。[原片音轨与时间点](../reference/audio/) 用于动画调校。要在本地使用原声，请在启动 Vite 或构建离线页面前，将音轨复制到 `web/local/eclipse.m4a`。
 

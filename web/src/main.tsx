@@ -5,7 +5,7 @@ import eclipse from '../../lottie/dist/eclipse.json'
 import './style.css'
 
 const initialRenderer =
-   new URLSearchParams(location.search).get('renderer') === 'webgl' ? 'WebGL' : 'Lottie'
+   new URLSearchParams(location.search).get('renderer') === 'lottie' ? 'Lottie' : 'WebGL'
 
 function downloadAsset() {
    const file = new Blob([JSON.stringify(eclipse)], { type: 'application/json' })
